@@ -6,66 +6,6 @@ For students to know where their classes are.
 For students to be able to locate the department of administration for their specific degree.
 
 
-The area inside the yellow line represents the part of campus that it is going to be modelled in the prototype.
-
-
-
-
-
-
-
-
-
-
-Storyboarding:
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 

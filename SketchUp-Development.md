@@ -5,10 +5,4 @@ Meiklejohn Hall(modeled by Joshua Deanon): This building is very important to ou
 ![](https://github.com/jdeanon/VR-PROJECT/blob/main/meklejohnpt2.PNG)
 ![](https://github.com/jdeanon/VR-PROJECT/blob/main/meiklejohnpt3.PNG)
 
-Valley Business and Technology Center(modeled by Miguel Braojos): We selected the Valley Business Technology building (VBT building) because we think that this building is the center of attention for students since the majority of students at East Bay university are focused in an engineering or a business major. In addition, this building offers a huge variety of resources for students such as IT labs, counsellors for students’ majors and even a little space where students can study and read in silence. Moreover, it also has a presentation room that is available to be reserve for further use. On the other hand, the most challenging thing when modelling this building was the creation of the presentation room. The reason for this is that the roof of the presentation room is inclined a certain angle, but that exact angle was unknown when constructing the building. So, in order to model it correctly and as accurately as possible, we had to use google earth to help get the measurements. This entire process took two hours. Nevertheless, SketchUp has been proven to be a very reliable and easy to use application for the modelling of our buildings. The main advantage is that it is very easy to use, and anyone could use it to model any building.
-
-Although there were plenty of difficulties to this application, there were many useful things that came out of this, such as learning how to use a designing application, and using creativity to create buildings.
-Using the SketchUp is hard, especially when modeling with detailed things. Our group have discussed for hours trying to find a way to make a new floor without using the Line tool. But in the whole picture, the SketchUp doing a great job modeling large buildings. The offset, the push/pull tools, and the paint bucket tools have done us a big help during our designing process. 
-
-
 

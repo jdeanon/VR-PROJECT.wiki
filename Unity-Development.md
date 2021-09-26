@@ -5,33 +5,4 @@ Meiklejohn Hall: The first thing that was added to this prototype was the Terrai
 ![](https://github.com/jdeanon/VR-PROJECT/blob/main/unitypt2.PNG)
 ![](https://github.com/jdeanon/VR-PROJECT/blob/main/unitypt3.PNG)
 ![](https://github.com/jdeanon/VR-PROJECT/blob/main/unitypt4.PNG)
-Valley Business and Technology Center: This building was imported from sketchUp onto a terrain with decorative trees so that the building can be the center of attention when the user enters the virtual simulation. Afterwards, the user can explore the building’s interior and exterior. Additionally, the user can press “m” to display a minimap and “r” to respawn at the coordinates where it started, just in case the user gets lost. Finally, there is a cylinder situated in front of the building and that the user can click on to display information about the building. 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Science Building: From previous work, we already use SketchUp to make a model of the Science Building. We imported the Science Building to Unity, and added some features to it. The first Scene we created is the Start Menu. Every game should have a Start Menu to inform user about the creator of the game, and also the name of the game. It has two buttons, Play and Quit. If user click the Play button, it will start the game. Also in game mode, user could click the menu button to pause the game and quit the game. It may sounds easy but it actually requires lots of knowledge about the Unity. Youtube videos play a huge role during this process. Because some knowledges are beyond what we learned from the class. In the game, we decided to put trees and mountains around the building. In order to do so, we first created terrin that we can make mountains and plant trees. And then we imported the SketchUp model to the Unity. One of the our main designers, Hansong, wanted to make an adventure and scary game for students to explore. He claims that if students got scared, they may have a better impression on that building. So he designed a character that has a flashlight in his hand, and make the scene darker than usual. Then the company wanted to add more functions to the game: a mini map that user can see in the corner when pressed “m”, and a button to click to show more information about the building. Although it seems pretty straightforward, it took us lots of time to figure out how to write the scripts and where to put those scripts. We had watched many Youtube videos and Hansong decided to create a new render texture, a raw image and a new camera that look straight down to the building. He managed to link the camera to the raw image, and put the raw image into the render texture. Therefore, under the control of the scripts, the camera and the raw image can be shown or hidden. We learned that Unity is really a complicated application, the prototype we created still have huge potentials. There are many features that we could add to the game and go deeper than what we have.

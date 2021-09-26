@@ -6,11 +6,4 @@ For students to know where their classes are.
 For students to be able to locate the department of administration for their specific degree.
 
 
-* [Analysis](https://github.com/jdeanon/VR-PROJECT/wiki/Analysis)
-* [Design](https://github.com/jdeanon/VR-PROJECT/wiki/Design)
-* [SketchUp Development](https://github.com/jdeanon/VR-PROJECT/wiki/SketchUp-Development)
-* [Unity Development](https://github.com/jdeanon/VR-PROJECT/wiki/Unity-Development)
-* [Conclusion](https://github.com/jdeanon/VR-PROJECT/wiki/Conclusion)
-
-
 
